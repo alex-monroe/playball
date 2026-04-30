@@ -1,5 +1,5 @@
 {
-  "name": "playball",
+  "name": "@amonroe7/playball",
   "version": "3.4.0",
   "description": "Watch MLB games from the comfort of your terminal",
   "keywords": [
@@ -28,13 +28,13 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/paaatrick/playball.git"
+    "url": "https://github.com/alex-monroe/playball.git"
   },
-  "author": "Patrick Kalita <patrick.kalita@gmail.com> (http://paaatrick.github.io/)",
+  "author": "amonroe7",
   "bugs": {
-    "url": "https://github.com/paaatrick/playball/issues"
+    "url": "https://github.com/alex-monroe/playball/issues"
   },
-  "homepage": "https://github.com/paaatrick/playball",
+  "homepage": "https://github.com/alex-monroe/playball",
   "preferGlobal": true,
   "license": "MIT",
   "dependencies": {
